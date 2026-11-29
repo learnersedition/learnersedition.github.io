@@ -11,71 +11,447 @@
 </style>
 <script>
 /*
-  CLEAN PINTEREST ROUTER — no obfuscation, no cloaking.
-  How it works:
-    1. Visitor arrives at  https://go.yourdomain.com/?id=/your-item-slug
-    2. This page loads routes.json (your public, human-readable routing table)
-    3. Exact slug match  -> redirect to that product, with UTM tags added
-       Keyword fallback -> redirect to a CATEGORY page (never a checkout)
-       No match         -> redirect to your storefront home (never a product —
-                           the visitor was promised a specific item you have
-                           not verified, so a checkout would be bait)
-       No id at all     -> redirect to your default / main offer
-    4. If JS or the fetch fails, the visitor still sees real links below.
-
-  Clean rule enforced by process, not code: only add a slug to routes.json
-  AFTER you have verified the destination product actually contains the
-  item named in the slug. That one rule is the difference between this
-  model and the bait-and-switch version.
+  CLEAN PINTEREST ROUTER — INLINE EDITION. No obfuscation, no cloaking:
+  the full routing table is readable below, in plain text.
+  The routes live inside this file (instead of a separate routes.json fetch)
+  so the redirect happens immediately, before the page is even drawn.
+    Exact slug match -> that product, with UTM tags added
+    No match         -> storefront home (never a checkout)
+    No id at all     -> the default / main offer
+  Clean rule enforced by process, not code: only add a slug AFTER verifying
+  the destination product actually contains the item named in the slug.
 */
+var CFG = {
+ "store": "https://learnersedition.gumroad.com/",
+ "default": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z",
+ "unknown": "https://learnersedition.gumroad.com/",
+ "routes": {
+  "/letter-a-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-a": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-a-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/a-is-for-apple-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-b-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-b": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-b-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/b-is-for-ball-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-c-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-c": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-c-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/c-is-for-cat-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-d-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-d": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-d-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/d-is-for-dog-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-e-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-e": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-e-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/e-is-for-egg-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-f-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-f": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-f-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/f-is-for-fish-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-g-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-g": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-g-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/g-is-for-goat-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-h-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-h": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-h-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/h-is-for-hat-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-i-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-i": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-i-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/i-is-for-igloo-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-j-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-j": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-j-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/j-is-for-jam-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-k-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-k": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-k-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/k-is-for-kite-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-l-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-l": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-l-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/l-is-for-lion-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-m-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-m": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-m-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/m-is-for-moon-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-n-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-n": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-n-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/n-is-for-nest-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-o-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-o": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-o-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/o-is-for-octopus-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-p-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-p": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-p-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/p-is-for-pig-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-q-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-q": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-q-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/q-is-for-quilt-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-r-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-r": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-r-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/r-is-for-rabbit-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-s-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-s": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-s-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/s-is-for-sun-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-t-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-t": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-t-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/t-is-for-tiger-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-u-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-u": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-u-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/u-is-for-umbrella-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-v-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-v": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-v-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/v-is-for-van-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-w-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-w": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-w-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/w-is-for-watermelon-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-x-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-x": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-x-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/x-is-for-box-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-y-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-y": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-y-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/y-is-for-yo-yo-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-z-tracing-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-z": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-z-worksheet-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/z-is-for-zebra-worksheet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-tracing-worksheets": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-tracing-printables": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-tracing-a-z": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-tracing-workbook": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-tracing-book": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/abc-tracing-worksheets": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/abc-tracing-book": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/tracing-letters-a-z": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/tracing-letters-worksheets": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-worksheets-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-worksheets-a-to-z": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-practice-worksheets": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-practice-chart": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/preschool-alphabet-worksheets": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/preschool-alphabet-tracing": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/kindergarten-alphabet-worksheets": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/beginning-sounds-worksheets": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/beginning-sounds-flashcards": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-recognition-activities": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-recognition-games": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-flashcards-printable": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-flashcards-with-pictures": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-coloring-pages": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-coloring-worksheets": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/preschool-worksheets-alphabet": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-activities-preschool": {
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  }
+ }
+};
 (function () {
   var params = new URLSearchParams(window.location.search);
   var id = (params.get('id') || '').trim();
   if (id && id.charAt(0) !== '/') id = '/' + id;
   id = id.replace(/\/+$/, '').toLowerCase();
-
   function go(url, slug) {
-    if (!url) return false;
+    if (!url) return;
     var sep = url.indexOf('?') === -1 ? '?' : '&';
     var utm = 'utm_source=pinterest&utm_medium=pin&utm_campaign=' +
       encodeURIComponent(slug ? slug.replace(/^\//, '') : 'home');
     window.location.replace(url + sep + utm);
-    return true;
   }
-
-  fetch('routes.json', { cache: 'no-cache' })
-    .then(function (r) { return r.json(); })
-    .then(function (cfg) {
-      if (!id) { go(cfg.default, ''); return; }
-      var route = cfg.routes && cfg.routes[id];
-      if (route && route.destination) { go(route.destination, id); return; }
-      var fb = cfg.fallbacks_by_keyword || {};
-      for (var kw in fb) {
-        if (kw.charAt(0) === '_') continue;
-        if (id.indexOf(kw) !== -1) { go(fb[kw], id); return; }
-      }
-      go(cfg.unknown || cfg.default, id);
-    })
-    .catch(function () {
-      // Fetch failed: leave the manual links in the body visible.
-      document.getElementById('fallback').style.display = 'block';
-    });
+  if (!id) { go(CFG.default, ''); return; }
+  var route = CFG.routes[id];
+  if (route && route.destination) { go(route.destination, id); return; }
+  go(CFG.unknown || CFG.default, id);
 })();
 </script>
 </head>
 <body>
-  <p>Taking you to the right page…</p>
-  <div id="fallback">
-    <p>If you are not redirected automatically, use one of these links:</p>
-    <p>
-      <!-- Replace these with your real store / category links -->
-      <a href="https://YOURSTORE.gumroad.com/">Visit our store</a><br>
-      <a href="https://YOURDOMAIN.com/">Visit our website</a>
-    </p>
+  <div id="fallback" style="display:none">
+    <p>Taking you to the right page…</p>
+    <p>If you are not redirected automatically, use this link:</p>
+    <p><a href="https://learnersedition.gumroad.com">Visit our store</a></p>
   </div>
+  <script>
+    // Show the help text only if we are still here after 3 seconds.
+    setTimeout(function () {
+      document.getElementById('fallback').style.display = 'block';
+    }, 3000);
+  </script>
   <noscript>
     <p>JavaScript is off, so automatic redirect is unavailable.
-       Please use the links above.</p>
+       Please use the link above.</p>
   </noscript>
 </body>
 </html>
