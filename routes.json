@@ -1,0 +1,918 @@
+{
+ "_comment": "CLEAN ROUTING TABLE \u2014 Little Learners Printables. Rule: a slug is listed ONLY because the destination product's published contents list includes the named item (verified 2026-11-28 against the live Gumroad page). Free-pack slugs are added only when the free product URL exists.",
+ "default": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z",
+ "unknown": "https://learnersedition.gumroad.com/",
+ "fallbacks_by_keyword": {},
+ "routes": {
+  "/letter-a-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter A trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-a": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter A trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-a-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter A play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/a-is-for-apple-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter A hero picture: apple"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-b-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter B trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-b": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter B trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-b-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter B play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/b-is-for-ball-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter B hero picture: ball"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-c-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter C trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-c": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter C trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-c-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter C play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/c-is-for-cat-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter C hero picture: cat"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-d-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter D trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-d": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter D trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-d-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter D play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/d-is-for-dog-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter D hero picture: dog"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-e-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter E trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-e": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter E trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-e-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter E play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/e-is-for-egg-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter E hero picture: egg"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-f-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter F trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-f": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter F trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-f-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter F play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/f-is-for-fish-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter F hero picture: fish"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-g-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter G trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-g": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter G trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-g-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter G play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/g-is-for-goat-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter G hero picture: goat"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-h-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter H trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-h": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter H trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-h-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter H play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/h-is-for-hat-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter H hero picture: hat"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-i-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter I trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-i": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter I trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-i-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter I play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/i-is-for-igloo-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter I hero picture: igloo"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-j-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter J trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-j": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter J trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-j-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter J play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/j-is-for-jam-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter J hero picture: jam"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-k-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter K trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-k": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter K trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-k-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter K play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/k-is-for-kite-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter K hero picture: kite"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-l-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter L trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-l": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter L trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-l-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter L play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/l-is-for-lion-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter L hero picture: lion"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-m-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter M trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-m": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter M trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-m-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter M play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/m-is-for-moon-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter M hero picture: moon"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-n-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter N trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-n": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter N trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-n-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter N play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/n-is-for-nest-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter N hero picture: nest"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-o-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter O trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-o": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter O trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-o-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter O play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/o-is-for-octopus-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter O hero picture: octopus"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-p-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter P trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-p": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter P trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-p-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter P play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/p-is-for-pig-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter P hero picture: pig"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-q-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Q trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-q": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Q trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-q-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Q play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/q-is-for-quilt-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Q hero picture: quilt"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-r-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter R trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-r": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter R trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-r-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter R play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/r-is-for-rabbit-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter R hero picture: rabbit"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-s-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter S trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-s": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter S trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-s-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter S play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/s-is-for-sun-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter S hero picture: sun"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-t-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter T trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-t": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter T trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-t-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter T play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/t-is-for-tiger-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter T hero picture: tiger"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-u-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter U trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-u": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter U trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-u-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter U play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/u-is-for-umbrella-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter U hero picture: umbrella"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-v-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter V trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-v": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter V trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-v-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter V play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/v-is-for-van-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter V hero picture: van"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-w-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter W trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-w": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter W trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-w-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter W play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/w-is-for-watermelon-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter W hero picture: watermelon"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-x-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter X trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-x": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter X trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-x-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter X play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/x-is-for-box-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter X hero picture: box"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-y-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Y trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-y": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Y trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-y-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Y play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/y-is-for-yo-yo-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Y hero picture: yo-yo"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-z-tracing-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Z trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/trace-the-letter-z": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Z trace page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-z-worksheet-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Z play page (find & circle, beginning sounds)"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/z-is-for-zebra-worksheet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Letter Z hero picture: zebra"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-tracing-worksheets": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z tracing workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-tracing-printables": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z tracing workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-tracing-a-z": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z tracing workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-tracing-workbook": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z tracing workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-tracing-book": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z tracing workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/abc-tracing-worksheets": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z tracing workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/abc-tracing-book": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z tracing workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/tracing-letters-a-z": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z tracing workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/tracing-letters-worksheets": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z tracing workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-worksheets-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-worksheets-a-to-z": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-practice-worksheets": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-practice-chart": {
+   "category": "alphabet-book",
+   "contains": [
+    "Alphabet Chart page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/preschool-alphabet-worksheets": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/preschool-alphabet-tracing": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/kindergarten-alphabet-worksheets": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/beginning-sounds-worksheets": {
+   "category": "alphabet-book",
+   "contains": [
+    "Beginning-sound activity on every play page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/beginning-sounds-flashcards": {
+   "category": "alphabet-book",
+   "contains": [
+    "Flashcards + beginning-sound pages"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-recognition-activities": {
+   "category": "alphabet-book",
+   "contains": [
+    "Find & circle pages"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/letter-recognition-games": {
+   "category": "alphabet-book",
+   "contains": [
+    "Find & circle + review games"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-flashcards-printable": {
+   "category": "alphabet-book",
+   "contains": [
+    "26 flashcards"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-flashcards-with-pictures": {
+   "category": "alphabet-book",
+   "contains": [
+    "26 flashcards with pictures"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-coloring-pages": {
+   "category": "alphabet-book",
+   "contains": [
+    "A picture to color on every letter page"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-coloring-worksheets": {
+   "category": "alphabet-book",
+   "contains": [
+    "Color-by-letter + pictures to color"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/preschool-worksheets-alphabet": {
+   "category": "alphabet-book",
+   "contains": [
+    "Full A-Z workbook"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  },
+  "/alphabet-activities-preschool": {
+   "category": "alphabet-book",
+   "contains": [
+    "Play pages + review games"
+   ],
+   "destination": "https://learnersedition.gumroad.com/l/trace-color-alphabet-a-z"
+  }
+ }
+}
